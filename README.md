@@ -6,7 +6,7 @@ ISA 401 Final Project, Fall 2026, Team [number], Section [A or B]
 
 | Item | Link |
 |---|---|
-| Dashboard (Tableau Public or Power BI) | [link] |
+| Dashboard (Tableau Public or Power BI) | [https://public.tableau.com/app/profile/isobel.bartels/viz/401_movie-box-office-analysis/PredictingMovieBox-OfficePerformance] |
 | Recorded technical presentation (YouTube, unlisted) | (https://youtu.be/ZxVeODkEYoY) |
 | This repository | [GitHub](https://github.com/izb04/NetflixMovieProfitability) |
 
