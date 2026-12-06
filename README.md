@@ -6,7 +6,7 @@ ISA 401 Final Project, Fall 2026, Team 10: Morgan Tanking, Isobel Bartels, Marin
 
 | Item | Link |
 |---|---|
-| Dashboard (Tableau Public or Power BI) | [https://public.tableau.com/app/profile/isobel.bartels/viz/401_movie-box-office-analysis/PredictingMovieBox-OfficePerformance] |
+| Dashboard (Tableau Public or Power BI) (Tableau) | [https://public.tableau.com/app/profile/isobel.bartels/viz/401_movie-box-office-analysis/PredictingMovieBox-OfficePerformance] |
 | Recorded technical presentation (YouTube, unlisted) | (https://youtu.be/ZxVeODkEYoY) |
 | This repository | [GitHub](https://github.com/izb04/NetflixMovieProfitability) |
 
@@ -17,7 +17,7 @@ ISA 401 Final Project, Fall 2026, Team 10: Morgan Tanking, Isobel Bartels, Marin
 |---|---|---|
 | Aliya Merchant | Developed the TMDb API data collection pipeline, expanded the master dataset to 700 movies, cleaned and validated movie data, prepared the analysis dataset, and documented the data collection process. Created additional Tableau visualizations to analyze financial performance and age-rating trends across release years. | [Portfolio Project](https://aliyamerchant06.github.io/portfolio/#movie-profitability) |
 | Isobel Bartels | Combined and validated our team’s movie financial, age-rating, and synopsis datasets in R, narrowing 700 candidate films to 222 eligible U.S. theatrical releases. Built visualizations and a Tableau Story to communicate our main findings. | [Portfolio Project](URL) |
-| Member 3 | Description of individual contributions | [Portfolio Project](URL) |
+| Member 3 | Description of individual contributions | [https://isobelbartels.com/projects/](URL) |
 | Member 4 | Description of individual contributions | [Portfolio Project](URL) |
 
 
