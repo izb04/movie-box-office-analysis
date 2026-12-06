@@ -15,7 +15,7 @@ ISA 401 Final Project, Fall 2026, Team 10: Morgan Tanking, Isobel Bartels, Marin
 
 | Team Member | Individual Contributions | Portfolio |
 |---|---|---|
-| Aliya Merchant | Developed the TMDb API data collection pipeline, expanded the master dataset to 700 movies, cleaned and validated movie data, prepared the analysis dataset, and documented the data collection process. | [Portfolio Project](https://aliyamerchant06.github.io/portfolio/#movie-profitability) |
+| Aliya Merchant | Developed the TMDb API data collection pipeline, expanded the master dataset to 700 movies, cleaned and validated movie data, prepared the analysis dataset, and documented the data collection process. Created additional Tableau visualizations to analyze financial performance and age-rating trends across release years. | (https://aliyamerchant06.github.io/portfolio/#movie-profitability) |
 | Isobel Bartels | Combined and validated our team’s movie financial, age-rating, and synopsis datasets in R, narrowing 700 candidate films to 222 eligible U.S. theatrical releases. Built visualizations and a Tableau Story to communicate our main findings. | [Portfolio Project](URL) |
 | Member 3 | Description of individual contributions | [Portfolio Project](URL) |
 | Member 4 | Description of individual contributions | [Portfolio Project](URL) |
