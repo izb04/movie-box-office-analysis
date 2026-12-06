@@ -7,7 +7,7 @@ ISA 401 Final Project, Fall 2026, Team [number], Section [A or B]
 | Item | Link |
 |---|---|
 | Dashboard (Tableau Public or Power BI) | [link] |
-| Recorded technical presentation (YouTube, unlisted) | [link] |
+| Recorded technical presentation (YouTube, unlisted) | (https://youtu.be/ZxVeODkEYoY) |
 | This repository | [GitHub](https://github.com/izb04/NetflixMovieProfitability) |
 
 
