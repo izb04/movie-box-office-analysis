@@ -1,6 +1,6 @@
 # Predicting Movie Box-Office Performance (2023–2025)
 
-ISA 401 Final Project, Fall 2026, Team [number], Section [A or B]
+ISA 401 Final Project, Fall 2026, Team 10: Morgan Tanking, Isobel Bartels, Marina Erceg, & Aliya Merchant, Section B
 
 ## Submission
 
