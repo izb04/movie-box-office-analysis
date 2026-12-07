@@ -17,7 +17,7 @@ ISA 401 Final Project, Fall 2026, Team 10: Morgan Tanking, Isobel Bartels, Marin
 |---|---|---|
 | Aliya Merchant | Developed the TMDb API data collection pipeline, expanded the master dataset to 700 movies, cleaned and validated movie data, prepared the analysis dataset, and documented the data collection process. Created additional Tableau visualizations to analyze financial performance and age-rating trends across release years. | [Portfolio Project](https://aliyamerchant06.github.io/portfolio/#movie-profitability) |
 | Isobel Bartels | Combined and validated our team’s movie financial, age-rating, and synopsis datasets in R, narrowing 700 candidate films to 222 eligible U.S. theatrical releases. Built visualizations and a Tableau Story to communicate our main findings. | [Portfolio Project](https://isobelbartels.com/projects/) |
-| Member 3 | Description of individual contributions | [Portfolio Project](URL) |
+| Morgan Tanking | Developed the movie synopsis collection and classification pipeline using studio websites, Wikipedia API integration, web scraping, and structured LLM extraction in R. Classified 253 movies by speculative premise, refined classification prompts, evaluated source consistency, corrected classification inconsistencies, and validated the final dataset for integration. | [Portfolio Project](https://morgantanking.github.io/portfolio/#movie-box-office) |
 | Member 4 | Description of individual contributions | [Portfolio Project](URL) |
 
 
@@ -33,7 +33,7 @@ Our team built the dataset in R, starting with a 20-movie pilot and expanding to
 |---|---|---|---|
 | [TMDb](https://developer.themoviedb.org/docs) | API | Reported budgets, revenue, genre, runtime, and U.S. theatrical release dates | `markdowns/00_movie_selection.Rmd`, `markdowns/01_tmdb.Rmd`, and `markdowns/ISA 401 - Movie Dataset Expansion.Rmd` |
 | [Wikidata](https://www.wikidata.org/) and [MPA Film Ratings](https://www.filmratings.com/) | API and rating verification | U.S. film ratings and verification status | `markdowns/02_wikidata.Rmd` |
-| Studio or distributor pages and [Wikipedia](https://en.wikipedia.org/) | LLM extraction from synopsis text | Whether a speculative element is central to the premise. Source URLs and review status are in the output. | `markdowns/02_synopsis_features.Rmd`, `markdowns/02_wikipedia_collection.Rmd`, and `markdowns/02_synopsis_final.Rmd` |
+| Studio or distributor pages and [Wikipedia](https://en.wikipedia.org/) | Web scraping, API integration, and structured LLM extraction | Whether a speculative element is central to the premise. Source URLs and review status are included in the output. | `markdowns/02_synopsis_features.Rmd`, `markdowns/02_wikipedia_collection.Rmd`, and `markdowns/02_synopsis_final.Rmd` |
 
 ## Pipeline
 
@@ -47,6 +47,8 @@ Our team built the dataset in R, starting with a 20-movie pilot and expanding to
 ## How to Reproduce
 
 Open `project.Rproj` in RStudio. Knit `markdowns/03_merge.Rmd`, then `markdowns/04_validate.Rmd`. The three processed input CSVs are included in the repo.
+
+The synopsis acquisition and classification methodology is documented in the three synopsis R Markdown files. These files can be knitted using the saved processed results without repeating web scraping or LLM API calls. Repeating the original acquisition requires additional R packages, private source inputs, and an OpenAI API key stored locally in `.Renviron`. Raw storyline text and API credentials should not be committed to the public repository.
 
 ## The Final Dataset
 
@@ -63,6 +65,8 @@ Open `project.Rproj` in RStudio. Knit `markdowns/03_merge.Rmd`, then `markdowns/
 The pilot included 15 randomly selected and five handpicked films. Fifteen of the 20 had complete financials. We expanded to 700 candidates, checked title matches and U.S. theatrical release dates, and kept unknown financial values blank.
 
 Both ratings and synopsis files matched the same 253 financially complete films by `movie_id`. Of those, 222 passed the theatrical release-year check (74 from 2023, 75 from 2024, and 73 from 2025). Of the 222, 202 had an assigned rating and 20 were marked `Unrated` after no match was found in the MPA database. None had a blank verification field. A total of 211 had a clear synopsis label with a confirmed source identity. Official synopses provided 86 of the 222 descriptions. Wikipedia provided the other 136.
+
+To evaluate synopsis classification consistency, five movies were compared using official promotional descriptions and Wikipedia plot summaries, resulting in 80% agreement. Nine descriptions were manually collected to address missing or insufficient storyline information. The classification prompt was refined to focus on the initial premise and exclude later plot developments. Six classifications were corrected following targeted AI-assisted source review. All original movie IDs and master release years were preserved.
 
 ## Validation Table
 
